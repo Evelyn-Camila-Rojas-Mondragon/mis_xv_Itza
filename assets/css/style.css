@@ -1,0 +1,1970 @@
+﻿/*==================================================
+        XV AÑOS - NATALIA ITZAYANA
+        Style Premium
+==================================================*/
+
+/*=============================
+        GOOGLE FONTS
+=============================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+
+
+/*=============================
+            VARIABLES
+=============================*/
+
+:root{
+
+    --color-fondo:#F8F4EE;
+    --color-blanco:#FFFFFF;
+    --color-dorado:#C8A96A;
+    --color-titulo:#8A6A32;
+    --color-texto:#555555;
+    --color-gris:#999999;
+
+    --sombra:
+        0 20px 45px rgba(0,0,0,.08);
+
+}
+
+
+/*=============================
+            RESET
+=============================*/
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:'Montserrat',sans-serif;
+
+    background:
+
+        radial-gradient(circle at top,#FFFDFB 0%,#F8F4EE 55%,#EFE6D8 100%);
+
+    color:var(--color-texto);
+
+    overflow-x:hidden;
+
+}
+body::before,
+body::after{
+
+    content:"❦";
+
+    position:fixed;
+
+    font-size:120px;
+
+    color:rgba(200,169,106,.06);
+
+    pointer-events:none;
+
+    z-index:-1;
+
+}
+
+body::before{
+
+    top:20px;
+
+    left:20px;
+
+}
+
+body::after{
+
+    bottom:20px;
+
+    right:20px;
+
+}
+
+/*=============================
+        LOADER
+=============================*/
+
+#loader{
+
+    position:fixed;
+
+    inset:0;
+
+    background:var(--color-fondo);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:99999;
+
+    transition:opacity 1s ease;
+
+}
+
+#loader.oculto{
+
+    opacity:0;
+
+    visibility:hidden;
+
+}
+
+.loader-contenido{
+
+    text-align:center;
+
+}
+
+.loader-flor{
+
+    font-size:60px;
+
+    color:var(--color-dorado);
+
+    animation:girar 10s linear infinite;
+
+}
+
+.loader-contenido h1{
+
+    margin-top:15px;
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:68px;
+
+    color:var(--color-titulo);
+
+}
+
+.loader-contenido p{
+
+    margin-top:12px;
+
+    letter-spacing:7px;
+
+    text-transform:uppercase;
+
+    color:#888;
+
+    font-size:17px;
+
+}
+
+
+/*=============================
+            HERO
+=============================*/
+
+.hero{
+
+    position:relative;
+
+    width:100%;
+
+    height:100vh;
+
+    background:
+
+        linear-gradient(rgba(0,0,0,.20),
+        rgba(0,0,0,.22)),
+
+        url("../img/portada.jpg");
+
+    background-size:cover;
+
+    background-position:center 78%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    overflow:hidden;
+
+}
+
+
+/*=============================
+        EFECTO KEN BURNS
+=============================*/
+
+.hero::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:url("../img/portada.jpg");
+
+    background-size:cover;
+
+    background-position:center 78%;
+
+    animation:kenburns 18s ease-in-out infinite alternate;
+
+    z-index:0;
+
+}
+
+.overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,.22);
+
+    z-index:1;
+
+}
+
+.contenido{
+
+    position:relative;
+
+    z-index:2;
+
+    color:white;
+
+    animation:entradaHero 2s ease;
+
+}
+
+.subtitulo{
+
+    letter-spacing:10px;
+
+    text-transform:uppercase;
+
+    font-size:22px;
+
+    font-weight:300;
+
+}
+
+.nombre{
+
+    margin:25px 0;
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:92px;
+
+    line-height:1;
+
+    font-weight:600;
+
+    text-shadow:0 10px 30px rgba(0,0,0,.35);
+
+}
+
+.fecha{
+
+    font-size:24px;
+
+}
+
+
+/*=============================
+            BOTÓN
+=============================*/
+
+.btn-abrir{
+
+    margin-top:45px;
+
+    padding:18px 55px;
+
+    border-radius:50px;
+
+    border:2px solid var(--color-dorado);
+
+    background:transparent;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.45s;
+
+    position:relative;
+
+    overflow:hidden;
+
+    backdrop-filter:blur(5px);
+
+}
+
+.btn-abrir:hover{
+
+    background:var(--color-dorado);
+
+    transform:translateY(-5px);
+
+    box-shadow:
+
+        0 20px 40px rgba(0,0,0,.18);
+
+}
+
+.btn-abrir::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:60%;
+
+    height:100%;
+
+    background:rgba(255,255,255,.30);
+
+    transform:skewX(-30deg);
+
+    transition:.7s;
+
+}
+
+.btn-abrir:hover::before{
+
+    left:150%;
+
+}
+/*==================================
+        BIENVENIDA
+==================================*/
+
+.bienvenida{
+
+    padding:140px 20px;
+
+    position:relative;
+
+    text-align:center;
+
+    background:
+        linear-gradient(to bottom,#F8F4EE,#FBF9F5);
+
+}
+
+.bienvenida::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:120px;
+
+    height:2px;
+
+    background:var(--color-dorado);
+
+    opacity:.35;
+
+}
+
+.bienvenida-contenido{
+
+    max-width:850px;
+
+    margin:auto;
+
+}
+
+.bienvenida h2{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:62px;
+
+    color:var(--color-titulo);
+
+    margin-bottom:35px;
+
+}
+
+.bienvenida p{
+
+    font-size:20px;
+
+    line-height:2.1;
+
+    color:#666;
+
+}
+
+.frase{
+
+    margin-top:45px;
+
+    font-style:italic;
+
+    font-size:21px;
+
+    color:#9A8458;
+
+}
+/*==================================
+        SEPARADOR
+==================================*/
+
+.separador{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px 0;
+
+    font-size:38px;
+
+    color:var(--color-dorado);
+
+    position:relative;
+
+}
+
+.separador::before,
+.separador::after{
+
+    content:"";
+
+    width:130px;
+
+    height:1px;
+
+    background:rgba(200,169,106,.45);
+
+    margin:0 25px;
+
+}
+/*==================================
+        CONTADOR
+==================================*/
+
+.contador{
+
+    padding:120px 20px;
+
+    text-align:center;
+
+}
+
+.contador h2{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:60px;
+
+    color:var(--color-titulo);
+
+    margin-bottom:60px;
+
+}
+
+.cuenta{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:30px;
+
+}
+
+.tiempo{
+
+    width:180px;
+
+    padding:35px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.72);
+
+    backdrop-filter:blur(12px);
+
+    -webkit-backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,255,255,.5);
+
+    box-shadow:var(--sombra);
+
+    transition:.45s;
+
+}
+
+.tiempo:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.tiempo span{
+
+    display:block;
+
+    font-size:58px;
+
+    font-weight:600;
+
+    color:var(--color-dorado);
+
+    font-family:'Cormorant Garamond',serif;
+
+}
+
+.tiempo p{
+
+    margin-top:12px;
+
+    text-transform:uppercase;
+
+    letter-spacing:4px;
+
+    font-size:14px;
+
+    color:#888;
+
+}
+/*==================================
+        FRASE BIBLICA
+==================================*/
+
+.frase-biblica{
+
+    padding:140px 20px;
+
+}
+
+.frase-contenedor{
+
+    max-width:900px;
+
+    margin:auto;
+
+    background:white;
+
+    border-radius:30px;
+
+    padding:70px;
+
+    text-align:center;
+
+    box-shadow:var(--sombra);
+
+    position:relative;
+
+}
+
+.cruz{
+
+    font-size:48px;
+
+    color:var(--color-dorado);
+
+    margin-bottom:25px;
+
+}
+
+.frase-contenedor h2{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:54px;
+
+    color:var(--color-titulo);
+
+    margin-bottom:25px;
+
+}
+
+.texto-biblico{
+
+    font-size:24px;
+
+    line-height:2;
+
+    color:#666;
+
+    font-style:italic;
+
+}
+
+.cita{
+
+    margin-top:35px;
+
+    color:var(--color-dorado);
+
+    font-size:22px;
+
+    letter-spacing:3px;
+
+}
+/*==================================
+        ANIMACIONES
+==================================*/
+
+.animar{
+
+    opacity:0;
+
+    transform:translateY(70px);
+
+    transition:
+
+        opacity 1s ease,
+
+        transform 1s ease;
+
+}
+
+.animar.visible{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+@keyframes girar{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+@keyframes entradaHero{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(50px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes aparecerLoader{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.9);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+@keyframes kenburns{
+
+    from{
+
+        transform:scale(1);
+
+    }
+
+    to{
+
+        transform:scale(1.12);
+
+    }
+
+}
+/*==================================
+        RESPONSIVE
+==================================*/
+
+@media(max-width:768px){
+
+    .nombre{
+
+        font-size:54px;
+
+    }
+
+    .subtitulo{
+
+        font-size:16px;
+
+        letter-spacing:5px;
+
+    }
+
+    .fecha{
+
+        font-size:20px;
+
+    }
+
+    .btn-abrir{
+
+        padding:16px 35px;
+
+        font-size:16px;
+
+    }
+
+    .bienvenida h2,
+    .contador h2,
+    .frase-contenedor h2{
+
+        font-size:42px;
+
+    }
+
+    .tiempo{
+
+        width:140px;
+
+        padding:25px;
+
+    }
+
+    .tiempo span{
+
+        font-size:42px;
+
+    }
+
+    .frase-contenedor{
+
+        padding:40px 25px;
+
+    }
+
+}
+/*==================================
+        PARALLAX HERO
+==================================*/
+
+.hero{
+
+    background-attachment:fixed;
+
+}
+
+@media(max-width:768px){
+
+    .hero{
+
+        background-attachment:scroll;
+
+    }
+
+}
+/*==================================
+      PARTICULAS DORADAS
+==================================*/
+
+.particulas{
+
+    position:absolute;
+
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+    z-index:1;
+
+}
+
+.particulas span{
+
+    position:absolute;
+
+    width:6px;
+
+    height:6px;
+
+    border-radius:50%;
+
+    background:rgba(255,220,160,.75);
+
+    animation:flotar linear infinite;
+
+}
+
+.particulas span:nth-child(1){
+
+    left:10%;
+    animation-duration:10s;
+    animation-delay:0s;
+
+}
+
+.particulas span:nth-child(2){
+
+    left:25%;
+    animation-duration:14s;
+    animation-delay:2s;
+
+}
+
+.particulas span:nth-child(3){
+
+    left:40%;
+    animation-duration:12s;
+    animation-delay:4s;
+
+}
+
+.particulas span:nth-child(4){
+
+    left:60%;
+    animation-duration:15s;
+    animation-delay:1s;
+
+}
+
+.particulas span:nth-child(5){
+
+    left:80%;
+    animation-duration:13s;
+    animation-delay:5s;
+
+}
+
+.particulas span:nth-child(6){
+
+    left:92%;
+    animation-duration:11s;
+    animation-delay:3s;
+
+}
+
+@keyframes flotar{
+
+    from{
+
+        transform:
+            translateY(110vh)
+            scale(.2);
+
+        opacity:0;
+
+    }
+
+    20%{
+
+        opacity:.8;
+
+    }
+
+    80%{
+
+        opacity:.8;
+
+    }
+
+    to{
+
+        transform:
+            translateY(-10vh)
+            scale(1);
+
+        opacity:0;
+
+    }
+
+}
+/*==================================
+      BOTON PREMIUM
+==================================*/
+
+.btn-abrir{
+
+    animation:respirar 3s ease-in-out infinite;
+
+}
+
+.btn-abrir::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:45%;
+
+    height:100%;
+
+    background:rgba(255,255,255,.45);
+
+    transform:skewX(-25deg);
+
+    animation:brillo 4.5s infinite;
+
+}
+
+@keyframes brillo{
+
+    0%{
+
+        left:-120%;
+
+    }
+
+    35%{
+
+        left:160%;
+
+    }
+
+    100%{
+
+        left:160%;
+
+    }
+
+}
+
+@keyframes respirar{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.03);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+/*==================================
+        FAMILIA
+==================================*/
+
+.familia{
+
+    padding:140px 20px;
+
+    background:linear-gradient(
+        to bottom,
+        #FBF8F3,
+        #F6F1E8
+    );
+
+}
+
+.familia-contenido{
+
+    max-width:1100px;
+
+    margin:auto;
+
+    text-align:center;
+
+}
+
+.icono-familia{
+
+    font-size:55px;
+
+    color:var(--color-dorado);
+
+    margin-bottom:25px;
+
+}
+
+.familia h2{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:60px;
+
+    color:var(--color-titulo);
+
+    margin-bottom:30px;
+
+}
+
+.familia-texto{
+
+    max-width:760px;
+
+    margin:0 auto 70px;
+
+    font-size:20px;
+
+    line-height:2;
+
+    color:#666;
+
+}
+
+.familia-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:40px;
+
+}
+
+.familia-card{
+
+    background:white;
+
+    border-radius:30px;
+
+    padding:55px 40px;
+
+    box-shadow:var(--sombra);
+
+    transition:.45s;
+
+}
+
+.familia-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 30px 60px rgba(0,0,0,.15);
+
+}
+
+.familia-card h3{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:38px;
+
+    color:var(--color-titulo);
+
+}
+
+.linea-dorada{
+
+    width:70px;
+
+    height:2px;
+
+    background:var(--color-dorado);
+
+    margin:20px auto 35px;
+
+}
+
+.nombre-persona{
+
+    font-size:24px;
+
+    line-height:1.8;
+
+    font-family:'Cormorant Garamond',serif;
+
+    color:#555;
+
+}
+
+.familia-card span{
+
+    display:block;
+
+    margin:18px 0;
+
+    font-size:28px;
+
+    color:var(--color-dorado);
+
+}
+@media(max-width:768px){
+
+.familia{
+
+    padding:90px 20px;
+
+}
+
+.familia h2{
+
+    font-size:42px;
+
+}
+
+.familia-texto{
+
+    font-size:18px;
+
+}
+
+.nombre-persona{
+
+    font-size:20px;
+
+}
+
+.familia-card{
+
+    padding:40px 25px;
+
+}
+
+}
+
+/*==================================
+            UBICACION
+==================================*/
+
+.ubicacion{
+
+    padding:140px 20px;
+
+    background:#FBF8F3;
+
+}
+
+.titulo-seccion{
+
+    text-align:center;
+
+    margin-bottom:70px;
+
+}
+
+.titulo-seccion span{
+
+    font-size:45px;
+
+    color:var(--color-dorado);
+
+}
+
+.titulo-seccion h2{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:60px;
+
+    color:var(--color-titulo);
+
+    margin:20px 0;
+
+}
+
+.titulo-seccion p{
+
+    font-size:20px;
+
+    color:#777;
+
+}
+
+.lugares{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(430px,1fr));
+
+    gap:45px;
+
+}
+
+.lugar{
+
+    background:white;
+
+    border-radius:28px;
+
+    padding:35px;
+
+    box-shadow:var(--sombra);
+
+    text-align:center;
+
+    transition:.45s;
+
+}
+
+.lugar:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 35px 70px rgba(0,0,0,.15);
+
+}
+
+.icono-lugar{
+
+    width:85px;
+
+    height:85px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:#F7F2E8;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:35px;
+
+    color:var(--color-dorado);
+
+    margin-bottom:25px;
+
+}
+
+.lugar h3{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:38px;
+
+    color:var(--color-titulo);
+
+}
+
+.hora-lugar{
+
+    margin:18px 0;
+
+    color:var(--color-dorado);
+
+    letter-spacing:3px;
+
+    font-weight:600;
+
+}
+
+.direccion{
+
+    color:#666;
+
+    line-height:1.8;
+
+    margin-bottom:30px;
+
+}
+
+.lugar iframe{
+
+    width:100%;
+
+    height:280px;
+
+    border:none;
+
+    border-radius:20px;
+
+}
+
+.btn-mapa{
+
+    display:inline-block;
+
+    margin-top:30px;
+
+    padding:16px 42px;
+
+    border-radius:40px;
+
+    text-decoration:none;
+
+    background:var(--color-dorado);
+
+    color:white;
+
+    font-weight:500;
+
+    transition:.35s;
+
+}
+
+.btn-mapa:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 18px 40px rgba(0,0,0,.18);
+
+}
+@media(max-width:768px){
+
+.ubicacion{
+
+    padding:90px 20px;
+
+}
+
+.titulo-seccion h2{
+
+    font-size:42px;
+
+}
+
+.lugares{
+
+    grid-template-columns:1fr;
+
+}
+
+.lugar{
+
+    padding:25px;
+
+}
+
+.lugar h3{
+
+    font-size:30px;
+
+}
+
+.lugar iframe{
+
+    height:220px;
+
+}
+}
+/*==================================
+        MENSAJE FINAL
+==================================*/
+
+.final{
+
+    position:relative;
+
+    padding:180px 20px;
+
+    background:linear-gradient(
+        180deg,
+        #F7F3EC 0%,
+        #EFE7D9 100%
+    );
+
+    overflow:hidden;
+
+}
+
+.final::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+        radial-gradient(circle at top, rgba(255,255,255,.55), transparent 60%);
+
+    pointer-events:none;
+
+}
+
+.final-contenido{
+
+    position:relative;
+
+    z-index:2;
+
+    max-width:900px;
+
+    margin:auto;
+
+    text-align:center;
+
+}
+
+.final-icono{
+
+    font-size:60px;
+
+    color:var(--color-dorado);
+
+    margin-bottom:35px;
+
+    animation:girarSuave 14s linear infinite;
+
+}
+
+.final h2{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:62px;
+
+    color:var(--color-titulo);
+
+    margin-bottom:35px;
+
+}
+
+.final-frase{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:34px;
+
+    font-style:italic;
+
+    color:#6E6E6E;
+
+    line-height:1.8;
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+
+.linea-final{
+
+    width:120px;
+
+    height:2px;
+
+    background:var(--color-dorado);
+
+    margin:50px auto;
+
+}
+
+.final-fecha{
+
+    letter-spacing:6px;
+
+    text-transform:uppercase;
+
+    color:#9A8458;
+
+    margin-bottom:25px;
+
+}
+
+.final h3{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:56px;
+
+    color:var(--color-titulo);
+
+    font-weight:600;
+
+}
+@media(max-width:768px){
+
+.final{
+
+    padding:120px 25px;
+
+}
+
+.final h2{
+
+    font-size:42px;
+
+}
+
+.final h3{
+
+    font-size:38px;
+
+}
+
+.final-frase{
+
+    font-size:24px;
+
+}
+
+.final-fecha{
+
+    letter-spacing:3px;
+
+}
+
+}
+
+/*==================================
+        BOTON AUDIO
+==================================*/
+
+.btn-audio{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:58px;
+
+    height:58px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.88);
+
+    backdrop-filter:blur(12px);
+
+    -webkit-backdrop-filter:blur(12px);
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+    font-size:24px;
+
+    cursor:pointer;
+
+    z-index:9999;
+
+    transition:.35s;
+
+}
+
+.btn-audio:hover{
+
+    transform:scale(1.12);
+
+}
+.btn-audio{
+
+    animation:latido 3s infinite;
+
+}
+
+@keyframes latido{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.08);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+/*==================================
+        MUSIC PLAYER PREMIUM
+==================================*/
+
+.music-player{
+
+    position:fixed;
+
+    bottom:25px;
+
+    right:25px;
+
+    width:280px;
+
+    background:rgba(255,255,255,.82);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border-radius:20px;
+
+    padding:15px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+
+    z-index:9999;
+
+}
+
+.cover{
+
+    width:60px;
+
+    height:60px;
+
+}
+
+.vinilo{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    background:
+
+        radial-gradient(circle,#444 15%,#111 16%,#111 28%,#222 29%,#111 40%,#222 41%,#111);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.centro{
+
+    width:14px;
+
+    height:14px;
+
+    border-radius:50%;
+
+    background:#D4AF37;
+
+}
+
+.girando{
+
+    animation:rotarVinilo 4s linear infinite;
+
+}
+
+.info{
+
+    flex:1;
+
+}
+
+.info h4{
+
+    font-size:16px;
+
+    color:#444;
+
+}
+
+.info p{
+
+    font-size:13px;
+
+    color:#999;
+
+    margin-top:4px;
+
+}
+
+#btnAudio{
+
+    width:45px;
+
+    height:45px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#C8A96A;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+#btnAudio:hover{
+
+    transform:scale(1.08);
+
+}
+
+@keyframes rotarVinilo{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .music-player{
+
+        width:220px;
+
+        right:15px;
+
+        bottom:15px;
+
+        padding:12px;
+
+    }
+
+    .info h4{
+
+        font-size:14px;
+
+    }
+
+    .info p{
+
+        font-size:12px;
+
+    }
+
+}
+/*==================================
+        BRILLO VINILO
+==================================*/
+
+.vinilo{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.vinilo::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:120%;
+
+    height:20%;
+
+    top:15%;
+
+    left:-120%;
+
+    background:rgba(255,255,255,.25);
+
+    transform:rotate(-25deg);
+
+    animation:brilloVinilo 5s infinite;
+
+}
+
+@keyframes brilloVinilo{
+
+    0%{
+
+        left:-150%;
+
+    }
+
+    40%{
+
+        left:150%;
+
+    }
+
+    100%{
+
+        left:150%;
+
+    }
+
+}
+/*==================================
+        EQUALIZER
+==================================*/
+
+.equalizer{
+
+    display:flex;
+
+    gap:3px;
+
+    margin-top:10px;
+
+    height:18px;
+
+    align-items:flex-end;
+
+}
+
+.equalizer span{
+
+    width:4px;
+
+    background:#C8A96A;
+
+    border-radius:5px;
+
+    animation:equalizer .8s infinite alternate;
+
+    animation-play-state:paused;
+
+}
+
+.equalizer span:nth-child(2){
+
+    animation-duration:.6s;
+
+}
+
+.equalizer span:nth-child(3){
+
+    animation-duration:.9s;
+
+}
+
+.equalizer span:nth-child(4){
+
+    animation-duration:.7s;
+
+}
+
+.equalizer.playing span{
+
+    animation-play-state:running;
+
+}
+
+@keyframes equalizer{
+
+    from{
+
+        height:4px;
+
+    }
+
+    to{
+
+        height:18px;
+
+    }
+
+}
+
+/*==================================
+        REPRODUCTOR REFINADO
+==================================*/
+.music-player{
+    width:min(340px, calc(100vw - 32px));
+    min-height:92px;
+    right:24px;
+    bottom:24px;
+    padding:13px 15px 13px 13px;
+    gap:13px;
+    border:1px solid rgba(255,255,255,.78);
+    border-radius:24px;
+    background:linear-gradient(135deg, rgba(255,255,255,.94), rgba(248,244,238,.82));
+    box-shadow:0 18px 45px rgba(45,31,14,.22), inset 0 1px 0 rgba(255,255,255,.9);
+}
+.cover,.vinilo{width:64px;height:64px;}
+.vinilo{flex:none;background:radial-gradient(circle,#d9b75f 0 10%,#16130f 11% 20%,#2c2924 21% 27%,#111 28% 38%,#292521 39% 43%,#12100e 44% 100%);box-shadow:0 7px 15px rgba(0,0,0,.22);}
+.centro{width:13px;height:13px;background:#f2d77f;box-shadow:0 0 0 4px rgba(200,169,106,.18);}
+.info{min-width:0;display:flex;flex:1;flex-direction:column;justify-content:center;}
+.music-label{margin-bottom:4px;color:#a07a35;font-size:9px;font-weight:600;letter-spacing:1.2px;text-transform:uppercase;}
+.info h4{overflow:hidden;color:#3f3427;font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:700;line-height:1;text-overflow:ellipsis;white-space:nowrap;}
+.info p{margin-top:5px;color:#86796b;font-size:11px;letter-spacing:.8px;}
+#btnAudio{display:grid;flex:none;width:48px;height:48px;place-items:center;border:1px solid rgba(255,255,255,.5);background:linear-gradient(145deg,#d9bb72,#b98d43);box-shadow:0 7px 15px rgba(145,103,35,.26);font-size:16px;}
+#btnAudio:hover,#btnAudio:focus-visible{outline:none;transform:translateY(-2px) scale(1.06);box-shadow:0 10px 20px rgba(145,103,35,.33);}
+.equalizer{height:10px;gap:3px;margin-top:7px;}
+.equalizer span{width:3px;background:#c8a96a;}
+@media(max-width:768px){.music-player{right:16px;bottom:16px;min-height:82px;padding:10px 12px 10px 10px;border-radius:20px;}.cover,.vinilo{width:54px;height:54px;}.info h4{font-size:18px;}#btnAudio{width:42px;height:42px;}}
